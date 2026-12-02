@@ -12,65 +12,41 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Nadila =====
-[1]Nadila      |16:34:09 | 30-11-2026| login OK @nadilarasati | score=3570 rank=2246
-[1]Nadila      |16:34:09 | 30-11-2026| serverTime=2026-11-30T16:34:09.000Z local=2026-11-30T16:34:09.946Z
+[1]Nadila      |23:28:01 | 01-12-2026| login OK @nadilarasati | score=3740 rank=2141
+[1]Nadila      |23:28:01 | 01-12-2026| serverTime=2026-12-01T23:28:00.000Z local=2026-12-01T23:28:01.132Z
 --> [1]Nadila menjalankan: Claim Daily
-[1]Nadila      |16:34:11 | 30-11-2026| daily: OK +10 poin score=3580
---> [1]Nadila menjalankan: Auto All Tasks (16 pending)
-[1]Nadila      |16:34:15 | 30-11-2026| [1/16] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127440456951894663
-[1]Nadila      |16:34:15 | 30-11-2026| delay 10s...
-[1]Nadila      |16:34:26 | 30-11-2026| [2/16] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127440515146218063
-[1]Nadila      |16:34:26 | 30-11-2026| delay 10s...
-[1]Nadila      |16:34:38 | 30-11-2026| [3/16] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127440684389472072
-[1]Nadila      |16:34:38 | 30-11-2026| delay 10s...
-[1]Nadila      |16:34:49 | 30-11-2026| [4/16] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127440622880928995
-[1]Nadila      |16:34:49 | 30-11-2026| delay 10s...
-[1]Nadila      |16:35:00 | 30-11-2026| [5/16] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127440813745703986
-[1]Nadila      |16:35:00 | 30-11-2026| delay 10s...
-[1]Nadila      |16:35:12 | 30-11-2026| [6/16] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127441045756101732
-[1]Nadila      |16:35:12 | 30-11-2026| delay 10s...
-[1]Nadila      |16:35:24 | 30-11-2026| [7/16] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127440814014380619
-[1]Nadila      |16:35:24 | 30-11-2026| delay 10s...
-[1]Nadila      |16:35:35 | 30-11-2026| [8/16] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127441109717959133
-[1]Nadila      |16:35:35 | 30-11-2026| delay 10s...
-[1]Nadila      |16:35:46 | 30-11-2026| [9/16] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127440863975167277
-[1]Nadila      |16:35:46 | 30-11-2026| delay 10s...
-[1]Nadila      |16:35:58 | 30-11-2026| [10/16] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127441046010158924
-[1]Nadila      |16:35:58 | 30-11-2026| delay 10s...
-[1]Nadila      |16:36:09 | 30-11-2026| [11/16] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127440939575593164
-[1]Nadila      |16:36:09 | 30-11-2026| delay 10s...
-[1]Nadila      |16:36:21 | 30-11-2026| [12/16] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127441075425288231
-[1]Nadila      |16:36:21 | 30-11-2026| delay 10s...
-[1]Nadila      |16:36:32 | 30-11-2026| [13/16] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127441186108717347
-[1]Nadila      |16:36:32 | 30-11-2026| delay 10s...
-[1]Nadila      |16:36:44 | 30-11-2026| [14/16] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127441419522410010
-[1]Nadila      |16:36:44 | 30-11-2026| delay 10s...
-[1]Nadila      |16:36:55 | 30-11-2026| [15/16] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127441173858014927
-[1]Nadila      |16:36:55 | 30-11-2026| delay 10s...
-[1]Nadila      |16:37:07 | 30-11-2026| [16/16] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/nadilarasati/status/2127441506346866225
-[1]Nadila      |16:37:07 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Nadila      |16:37:08 | 30-11-2026| [1/1] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127380514701263 | proof=https://x.com/nadilarasati/status/2127441411631664871
+[1]Nadila      |23:28:03 | 01-12-2026| daily: OK +10 poin score=3750
+--> [1]Nadila menjalankan: Auto All Tasks (4 pending)
+[1]Nadila      |23:28:04 | 01-12-2026| [1/4] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nadilarasati/status/2127907020359795709
+[1]Nadila      |23:28:04 | 01-12-2026| delay 10s...
+[1]Nadila      |23:28:16 | 01-12-2026| [2/4] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nadilarasati/status/2127907128014524016
+[1]Nadila      |23:28:16 | 01-12-2026| delay 10s...
+[1]Nadila      |23:28:28 | 01-12-2026| [3/4] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nadilarasati/status/2127907127120140674
+[1]Nadila      |23:28:28 | 01-12-2026| delay 10s...
+[1]Nadila      |23:28:40 | 01-12-2026| [4/4] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nadilarasati/status/2127907352333265249
+[1]Nadila      |23:28:40 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Nadila      |23:28:41 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/nadilarasati/status/2127907176142715765
 --> [1]Nadila menjalankan: Watch Anime
-[1]Nadila      |16:37:08 | 30-11-2026| watch: semua video sudah completed
+[1]Nadila      |23:28:42 | 01-12-2026| watch: semua video sudah completed
 --> [1]Nadila menjalankan: Read Article
-[1]Nadila      |16:37:09 | 30-11-2026| news: 35/35 artikel selesai dibaca
-[1]Nadila      |16:37:10 | 30-11-2026| mint eligibility: {"userId":"1670849912421126144","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nadilarasati","status":"submitted","revision":"5c5ebb53-9e9c-4da8-9822-28460cc09
-[1]Nadila      |16:37:10 | 30-11-2026| news: semua artikel sudah dibaca
+[1]Nadila      |23:28:42 | 01-12-2026| news: 35/35 artikel selesai dibaca
+[1]Nadila      |23:28:44 | 01-12-2026| mint eligibility: {"userId":"1670849912421126144","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nadilarasati","status":"submitted","revision":"5c5ebb53-9e9c-4da8-9822-28460cc09
+[1]Nadila      |23:28:44 | 01-12-2026| news: semua artikel sudah dibaca
 --> [1]Nadila menjalankan: Quiz Anime
 --> [1]Nadila menjalankan: Music Missions (realtime, bisa lama!)
-[1]Nadila      |16:37:11 | 30-11-2026| music: kedua misi sudah tercapai, stop
-[1]Nadila      |16:37:11 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Nadila      |16:37:11 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Nadila      |16:37:11 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Nadila      |23:28:45 | 01-12-2026| music: kedua misi sudah tercapai, stop
+[1]Nadila      |23:28:46 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Nadila      |23:28:46 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nadila      |23:28:46 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nadila menjalankan: Claim Missions
-[1]Nadila      |16:37:12 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Nadila      |16:37:12 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Nadila      |16:37:12 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Nadila      |23:28:46 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Nadila      |23:28:46 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nadila      |23:28:46 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nadila menjalankan: Check Eligibility
 
 --- eligibility [1]Nadila ---
-  @nadilarasati | score=3570 rank=2246
-  tasks    [####----------------] 4/20
+  @nadilarasati | score=3740 rank=2141
+  tasks    [################----] 18/22
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -81,17 +57,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Nadila menjalankan: Read Manga
-[1]Nadila      |16:37:14 | 30-11-2026| manga: 0/13 chapter belum completed
+[1]Nadila      |23:28:49 | 01-12-2026| manga: 0/13 chapter belum completed
 --> [1]Nadila menjalankan: Get Gift
-[1]Nadila      |16:37:17 | 30-11-2026| gift: 3/12 belum diterima
-[1]Nadila      |16:37:18 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nadila      |16:37:20 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nadila      |16:37:23 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nadila      |23:28:51 | 01-12-2026| gift: 3/12 belum diterima
+[1]Nadila      |23:28:52 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nadila      |23:28:54 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nadila      |23:28:57 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Nadila menjalankan: Setup Profile
-[1]Nadila      |16:37:25 | 30-11-2026| profile: bio="https://x.com/nadilarasati" fav=yuki rewardAt=1791684638
-[1]Nadila      |16:37:25 | 30-11-2026| profile: bonus sudah diklaim, skip
+[1]Nadila      |23:29:00 | 01-12-2026| profile: bio="https://x.com/nadilarasati" fav=yuki rewardAt=1791684638
+[1]Nadila      |23:29:00 | 01-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Nadila menjalankan: Bind Wallet
-[1]Nadila      |16:37:26 | 30-11-2026| wallet: sudah terikat BV9iChmR63... (solana)
+[1]Nadila      |23:29:00 | 01-12-2026| wallet: sudah terikat BV9iChmR63... (solana)
 
 == RINGKASAN ==
-- Nadila: daily=claimed | tasks OK 17/17 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Nadila: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
